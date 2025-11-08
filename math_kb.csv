@@ -1,0 +1,11 @@
+Question,Solution,Answer
+"What is 10 + 5?","Add the two numbers. 10 + 5 = 15.","15"
+"What is the Pythagorean theorem?","In a right-angled triangle, the square of the hypotenuse (c) is equal to the sum of the squares of the other two sides (a and b). The formula is a^2 + b^2 = c^2.","a^2 + b^2 = c^2"
+"How to find the area of a circle?","The area (A) of a circle is found by multiplying pi (approx 3.14159) by the square of the radius (r). The formula is A = pi * r^2.","A = pi * r^2"
+"What is 20 - 8?","Subtract 8 from 20. 20 - 8 = 12.","12"
+"What is 7 * 3?","Multiply 7 by 3. 7 * 3 = 21.","21"
+"What is 100 / 10?","Divide 100 by 10. 100 / 10 = 10.","10"
+"How do you find the perimeter of a rectangle?","The perimeter (P) of a rectangle is found by adding all four sides. The formula is P = 2 * (length + width).","P = 2 * (l + w)"
+"What is the square root of 64?","The square root of 64 is the number that, when multiplied by itself, equals 64. That number is 8.","8"
+"What is 2^3 (2 to the power of 3)?","This means 2 * 2 * 2.  2*2=4, and 4*2=8.","8"
+"What is 5! (5 factorial)?","5 factorial (5!) means 5 * 4 * 3 * 2 * 1.  5*4=20, 20*3=60, 60*2=120, 120*1=120.","120"
